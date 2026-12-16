@@ -1,0 +1,12 @@
+name: exo-life
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - pyarrow
+  - matplotlib
+  - astropy
+  - scipy
+  - pymc
+  - arviz

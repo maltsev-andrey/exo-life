@@ -1,0 +1,44 @@
+pl_name,hostname,pl_rade,pl_bmasse,insol_used,insol_source,st_teff,teff_clipped,sy_dist,in_hz_conservative,esi,discoverymethod,disc_year
+Teegarden's Star b,Teegarden's Star,1.05,1.16,1.08,archive,3034.0,False,3.83078,False,0.9685485552825746,Radial Velocity,2019
+TOI-700 d,TOI-700,1.145,1.58,0.85,archive,3459.0,False,31.1265,True,0.9256353800502964,Transit,2020
+TOI-700 e,TOI-700,0.919,0.718,1.27,archive,3459.0,False,31.1265,False,0.9186230434414223,Transit,2023
+TRAPPIST-1 d,TRAPPIST-1,0.788,0.388,1.115,archive,2566.0,True,12.42988881,False,0.9129650690693026,Transit,2016
+Kepler-1649 c,Kepler-1649,1.06,1.2,0.75,archive,3240.0,False,92.1913,True,0.9122376506188821,Transit,2020
+GJ 3378 b,GJ 3378,1.32,2.3,0.91,archive,3340.0,False,7.72274,True,0.9063376384030746,Radial Velocity,2026
+LP 890-9 c,LP 890-9,1.367,25.3,0.906,archive,2850.0,False,32.4298,True,0.8962589744442142,Transit,2022
+Ross 128 b,Ross 128,1.11,1.4,1.38,archive,3192.0,False,3.37454,False,0.8924836926590604,Radial Velocity,2017
+K2-72 e,K2-72,1.29,2.21,1.2,archive,3360.47,False,66.4321,False,0.8910476190799473,Transit,2016
+GJ 1002 b,GJ 1002,1.03,1.08,0.67,archive,3024.0,False,4.84867,True,0.8891215621591867,Radial Velocity,2022
+Kepler-438 b,Kepler-438,1.12,1.46,1.4,archive,3748.0,False,195.94287175,False,0.8866586276648858,Transit,2015
+GJ 273 b,GJ 273,1.51,2.89,1.06,archive,3382.0,False,5.921535,False,0.8795479581486615,Radial Velocity,2017
+Proxima Cen b,Proxima Cen,1.02,1.055,0.641,archive,2900.0,False,1.30119,True,0.8794862118112134,Radial Velocity,2016
+L 98-59 f,L 98-59,1.48,2.8,1.1,archive,3415.0,False,10.6194,False,0.8763841367493647,Radial Velocity,2025
+GJ 1061 c,GJ 1061,1.19,1.81,1.4,archive,2953.0,False,3.67278,False,0.8723732043170229,Radial Velocity,2020
+Wolf 1069 b,Wolf 1069,1.08,1.26,0.652,archive,3158.0,False,9.58341,True,0.8711984710362665,Radial Velocity,2023
+TRAPPIST-1 e,TRAPPIST-1,0.92,0.692,0.646,archive,2566.0,True,12.42988881,True,0.8673105686657108,Transit,2017
+Kepler-452 b,Kepler-452,1.63,3.29,1.1,archive,5757.0,False,551.727,True,0.8510253052945458,Transit,2015
+Kepler-1410 b,Kepler-1410,1.78,3.82,1.06,archive,4092.0,False,367.0,False,0.8357453858285102,Transit,2016
+GJ 1061 d,GJ 1061,1.16,1.67,0.6,archive,2953.0,False,3.67278,True,0.8333333333333334,Radial Velocity,2020
+Kepler-1652 b,Kepler-1652,1.6,3.19,0.81,archive,3638.0,False,252.0,True,0.8297486293633161,Transit,2017
+Kepler-442 b,Kepler-442,1.34,2.36,0.66,archive,4402.0,False,365.965,True,0.8244038109428322,Transit,2015
+GJ 667 C c,GJ 667 C,1.77,3.8,0.8774,archive,3350.0,False,7.24396,True,0.8215055832449352,Radial Velocity,2013
+K2-3 d,K2-3,1.458,2.2,1.44,archive,3844.0,False,44.0727,False,0.8166653758826898,Transit,2015
+Kepler-296 e,Kepler-296,1.53,2.96,1.41,archive,3740.0,False,167.0,False,0.8099556024880243,Transit,2014
+Kepler-1544 b,Kepler-1544,1.78,3.82,0.833,archive,4886.0,False,335.09,True,0.8086281685953693,Transit,2016
+Wolf 1061 c,Wolf 1061,1.66,3.41,1.3,archive,3342.0,False,4.30592,False,0.8085842158543538,Radial Velocity,2015
+Kepler-62 e,Kepler-62,1.61,36.0,1.352,archive,4925.0,False,300.874,False,0.8072184566914409,Transit,2013
+TOI-1266 d,TOI-1266,1.74,3.68,1.3,archive,3563.0,False,36.0118,False,0.7966926237778118,Transit Timing Variations,2025
+TOI-715 b,TOI-715,1.55,3.02,0.67,archive,3075.0,False,42.4048,True,0.7933029535693372,Transit,2023
+GJ 667 C f,GJ 667 C,1.45,2.7,0.5633,archive,3350.0,False,7.24396,True,0.7670005319570253,Radial Velocity,2013
+Kepler-1229 b,Kepler-1229,1.4,2.54,0.524,archive,3784.0,False,265.482,True,0.7570028852844346,Transit,2016
+Kepler-62 f,Kepler-62,1.41,35.0,0.5,archive,4925.0,False,300.874,True,0.7438080033056019,Transit,2013
+Kepler-296 f,Kepler-296,1.8,3.89,0.62,archive,3740.0,False,167.0,True,0.7394168062763248,Transit,2014
+TRAPPIST-1 f,TRAPPIST-1,1.045,1.039,0.373,archive,2566.0,True,12.42988881,True,0.7289579668706023,Transit,2017
+Teegarden's Star c,Teegarden's Star,1.02,1.05,0.35,archive,3034.0,False,3.83078,True,0.7165086683359201,Radial Velocity,2019
+Gl 725 B c,Gl 725 B,1.66,3.4,0.4742,archive,3379.0,False,6.842357,True,0.6954913753108748,Radial Velocity,2026
+LHS 1140 b,LHS 1140,1.73,5.6,0.43,archive,3096.0,False,14.9861,True,0.6637658141013827,Transit,2017
+Kepler-186 f,Kepler-186,1.17,1.71,0.3,archive,3755.0,False,177.594,True,0.6522124427994003,Transit,2014
+GJ 251 c,GJ 251,1.8,3.88,0.404,archive,3342.0,False,5.58057,True,0.6411477295213726,Radial Velocity,2025
+GJ 1002 c,GJ 1002,1.1,1.36,0.257,archive,3024.0,False,4.84867,True,0.624049832733041,Radial Velocity,2022
+GJ 667 C e,GJ 667 C,1.45,2.7,0.3022,archive,3350.0,False,7.24396,True,0.6155386645591204,Radial Velocity,2013
+TRAPPIST-1 g,TRAPPIST-1,1.129,1.321,0.252,archive,2566.0,True,12.42988881,True,0.6149506585033755,Transit,2017

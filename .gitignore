@@ -1,0 +1,9 @@
+# large regenerable caches (see src/ingest.py, src/download_dr25.sh)
+data/pscomppars.parquet
+data/dr25/q1_q17_dr25_ks.csv
+data/dr25/q1_q17_dr25_koi.csv
+data/dr25/stellar_gk.parquet
+data/dr25/kplr_dr25_*.txt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

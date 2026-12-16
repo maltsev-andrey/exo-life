@@ -1,0 +1,7 @@
+{
+  "alpha": 29.584872202962657,
+  "beta": 0.28576162823033147,
+  "c": 0.8825692320803731,
+  "form": "c * GammaCDF(mes; alpha, scale=beta)",
+  "fit": "binomial MLE on INJ1 (GK sample), bins of 0.5 MES"
+}
