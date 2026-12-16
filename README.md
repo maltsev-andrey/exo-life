@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Data](https://img.shields.io/badge/data-NASA%20Exoplanet%20Archive-orange.svg)
-![Status](https://img.shields.io/badge/status-phase%203%20of%205-blueviolet.svg)
+![Status](https://img.shields.io/badge/status-phase%204%20of%205-blueviolet.svg)
 
 ![Habitable zone screen](figures/fig_hz_screen.png)
 
@@ -96,6 +96,14 @@ two-parameter index over radius and insolation — a ranking aid, not a habitabi
 
 *Phase 3 headline: a hierarchical Poisson model over a 6x6 period-radius grid with per-star completeness gives a total occurrence of 0.78 [0.72, 0.84] planets per GK star (P 50-500 d, R 0.5-4 R⊕) and an eta-Earth-box estimate of 0.087 [0.077, 0.097] - the latter pooling-driven, since Kepler is nearly blind in that box (see chapter 3 caveats).*
 
+![Drake distribution](figures/fig_drake_n.png)
+
+*Phase 4: the Drake equation with honest uncertainty, 10⁹ Monte Carlo samples on a Tesla V100 (0.8 × 10⁹ samples/s). The answer spans ~30 orders of magnitude; under these priors P(no other communicative civilization in the galaxy) ≈ 0.90. The number that IS well measured: ~3.4 billion habitable rocky planets around GK stars in the Milky Way, from our phase 3 posterior.*
+
+![Drake sensitivity](figures/fig_drake_sensitivity.png)
+
+*The project's punchline: the astronomical factor (eta, measured in phase 3 from Kepler data) contributes 0.1% of the uncertainty. The biological factor f_l — probability that life emerges on a habitable planet, for which zero data exists — contributes 93%. Any confident claim about alien life is a claim about f_l.*
+
 The phase 2 screen yields **43 rocky optimistic-HZ candidates** (28 conservative) out of
 5877 screenable planets. All five canonical HZ planets used as sanity targets
 (TRAPPIST-1 e, Proxima Cen b, Kepler-442 b, Kepler-186 f, TOI-700 d) are recovered by
@@ -129,7 +137,7 @@ python src/hz_screen.py     # writes data/hz_candidates.csv + figure
 - [x] Phase 1 — ingest + EDA
 - [x] Phase 2 — habitability screen + ESI
 - [x] Phase 3 — Bayesian eta-Earth (Kepler DR25, PyMC)
-- [ ] Phase 4 — Drake Monte Carlo on GPU (CUDA, 10⁹+ samples)
+- [x] Phase 4 — Drake Monte Carlo on GPU (CuPy/V100, 3×10⁹ samples)
 - [ ] Phase 5 — report + wiki book
 
 ## References
