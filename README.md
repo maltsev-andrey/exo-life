@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Data](https://img.shields.io/badge/data-NASA%20Exoplanet%20Archive-orange.svg)
-![Status](https://img.shields.io/badge/status-phase%204%20of%205-blueviolet.svg)
+![Status](https://img.shields.io/badge/status-v1.0%20complete-success.svg)
 
 ![Habitable zone screen](figures/fig_hz_screen.png)
 
@@ -20,6 +20,8 @@
 | **Candidates** | 43 rocky planets in the optimistic HZ, 28 in the conservative HZ |
 | **Top of the list** | Teegarden's Star b, TOI-700 d/e, TRAPPIST-1 d, Kepler-1649 c, Proxima Cen b |
 | **Honesty first** | Confirmed detections of extraterrestrial life: zero. This project quantifies habitability and uncertainty, never "the probability of life is X" |
+
+**The bottom line** (full story in the [final report](report/final-report.md)): the galaxy holds ~3.4 billion habitable rocky planets around GK stars — measured to better than a factor of two. Whether any hosts life is not a measurable quantity today: 93% of the uncertainty sits in a single factor, f_l, for which zero data exists.
 
 ## Table of contents
 
@@ -138,7 +140,7 @@ python src/hz_screen.py     # writes data/hz_candidates.csv + figure
 - [x] Phase 2 — habitability screen + ESI
 - [x] Phase 3 — Bayesian eta-Earth (Kepler DR25, PyMC)
 - [x] Phase 4 — Drake Monte Carlo on GPU (CuPy/V100, 3×10⁹ samples)
-- [ ] Phase 5 — report + wiki book
+- [x] Phase 5 — [final report](report/final-report.md) + wiki book
 
 ## References
 
