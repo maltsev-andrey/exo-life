@@ -102,6 +102,12 @@ underlies all published eta-Earth values. Published conservative-HZ estimates
 (Bryson et al. 2021: 0.37–0.60 with wide errors, different box definition) are not
 in conflict once box width and extrapolation models are accounted for.
 
+v1.1 addendum: a six-variant sensitivity analysis (priors, pooling structure,
+score threshold, and a false-alarm correction built on Robovetter effectiveness
+E = 0.985 measured from the inverted/scrambled runs) brackets eta-Earth at
+**0.09-0.14 per star**. The phase 4 uncertainty inflation already covers this
+range, so downstream conclusions are unchanged.
+
 Details: `report/wiki-ch03-eta-earth.md`.
 
 ## 5. From population to the Drake question (phase 4)

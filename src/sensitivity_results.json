@@ -1,0 +1,86 @@
+[
+  {
+    "label": "A baseline: score>=0.9, pooling HN(2)",
+    "n_total": 223,
+    "eta_earth": [
+      0.0769,
+      0.0867,
+      0.0965
+    ],
+    "f_total": [
+      0.7166,
+      0.7776,
+      0.8388
+    ]
+  },
+  {
+    "label": "B no pooling (independent cells)",
+    "n_total": 223,
+    "eta_earth": [
+      0.075,
+      0.1964,
+      0.5415
+    ],
+    "f_total": [
+      0.9517,
+      1.575,
+      3.4433
+    ]
+  },
+  {
+    "label": "C strong pooling HN(0.5)",
+    "n_total": 223,
+    "eta_earth": [
+      0.0774,
+      0.087,
+      0.0962
+    ],
+    "f_total": [
+      0.7191,
+      0.7788,
+      0.8371
+    ]
+  },
+  {
+    "label": "D score>=0.5, pooling HN(2)",
+    "n_total": 299,
+    "eta_earth": [
+      0.1089,
+      0.1194,
+      0.1327
+    ],
+    "f_total": [
+      0.9948,
+      1.0629,
+      1.1361
+    ]
+  },
+  {
+    "label": "E all candidates, pooling HN(2)",
+    "n_total": 331,
+    "eta_earth": [
+      0.1351,
+      0.1849,
+      0.3835
+    ],
+    "f_total": [
+      1.1782,
+      1.326,
+      1.6764
+    ]
+  },
+  {
+    "label": "F all cand. + FP offset (E=0.985)",
+    "n_total": 331,
+    "eta_earth": [
+      0.124,
+      0.1395,
+      0.1842
+    ],
+    "f_total": [
+      1.1178,
+      1.2032,
+      1.3283
+    ]
+  }
+]

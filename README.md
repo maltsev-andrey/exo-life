@@ -98,6 +98,10 @@ two-parameter index over radius and insolation — a ranking aid, not a habitabi
 
 *Phase 3 headline: a hierarchical Poisson model over a 6x6 period-radius grid with per-star completeness gives a total occurrence of 0.78 [0.72, 0.84] planets per GK star (P 50-500 d, R 0.5-4 R⊕) and an eta-Earth-box estimate of 0.087 [0.077, 0.097] - the latter pooling-driven, since Kepler is nearly blind in that box (see chapter 3 caveats).*
 
+![Sensitivity](figures/fig_sensitivity.png)
+
+*v1.1: eta-Earth under six modeling variants. Robust to prior choices (A vs C), structurally dependent on pooling (B), and systematically bracketed by catalog treatment: 0.09 (strict score cut) to 0.14 (all candidates with measured false-alarm contamination, Robovetter effectiveness 0.985 from the inverted/scrambled runs).*
+
 ![Drake distribution](figures/fig_drake_n.png)
 
 *Phase 4: the Drake equation with honest uncertainty, 10⁹ Monte Carlo samples on a Tesla V100 (0.8 × 10⁹ samples/s). The answer spans ~30 orders of magnitude; under these priors P(no other communicative civilization in the galaxy) ≈ 0.90. The number that IS well measured: ~3.4 billion habitable rocky planets around GK stars in the Milky Way, from our phase 3 posterior.*

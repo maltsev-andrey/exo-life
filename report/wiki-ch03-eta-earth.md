@@ -72,10 +72,44 @@ grid. Total ~0.8 planets per GK star in P 50-500 d, R 0.5-4 R_E.
 - Score cut (0.9) trades completeness for reliability; the efficiency plateau c
   partially double-counts vetting losses with the score cut. Sensitivity run planned.
 
+## v1.1 addendum — reliability and sensitivity (2026-12-17)
+
+Robovetter effectiveness measured on INV/SCR false-alarm sets restricted to our GK
+sample and period range: E = 0.988 (inverted, n=2510) / 0.984 (scrambled, n=5344).
+Expected instrumental false alarms among candidates: N_FP_obs x (1-E)/E per cell —
+small globally, but concentrated at long periods, exactly where the eta-Earth box
+lives.
+
+Six model variants (`src/eta_earth_sensitivity.py`, forest plot
+`figures/fig_sensitivity.png`):
+
+| Variant | n | eta-Earth (median, 68% CI) |
+|---|---|---|
+| A score >= 0.9, partial pooling (v1.0) | 223 | 0.087 [0.077, 0.097] |
+| B no pooling | 223 | 0.196 [0.075, 0.541] |
+| C strong pooling prior | 223 | 0.087 [0.077, 0.096] |
+| D score >= 0.5 | 299 | 0.119 [0.109, 0.133] |
+| E all candidates, no correction | 331 | 0.185 [0.135, 0.384] |
+| F all candidates + false-alarm offset | 331 | 0.140 [0.124, 0.184] |
+
+Conclusions:
+
+- **Prior width is irrelevant** (A = C to the third decimal); the data set the
+  pooling scale.
+- **The pooling structure itself is load-bearing**: without it the CI widens
+  six-fold (B). The ch. 3 caveat is now a number.
+- **Catalog treatment dominates the systematics.** The defensible range is
+  **eta-Earth 0.09-0.14**: A as the conservative score-cut treatment, F as the
+  more principled all-candidates-plus-measured-contamination treatment. The
+  remaining A-F gap is either real low-score planets or astrophysical false
+  positives, which INV/SCR (instrumental false alarms only) cannot arbitrate.
+- The phase 4 eta inflation (LogNormal sigma 0.5, a ~1.65x one-sigma factor)
+  covers this systematic range — the Drake-stage conclusions are unchanged.
+
 ## Reproduce
 
 ```
-python src/dr25_prepare.py        # on the host with the 125 MB stellar CSV
+python src/dr25_prepare.py        # on the host with the 125 MB stellar CSV        # on the host with the 125 MB stellar CSV
 python src/inj1_aggregate.py      # on the host with the 46 MB INJ1 file
 python src/fit_efficiency.py
 python src/completeness.py
